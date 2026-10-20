@@ -1,7 +1,7 @@
 ### Hi there
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=MohamedElashri&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=MohamedElashri&style=for-the-badge" alt="Profile views" />
 </p>
 
 I am a particle physicist and scientific software developer working with the [LHCb experiment at CERN](https://home.cern/science/experiments/lhcb). My work combines particle-physics data analysis with C++, CUDA, Python, machine learning, and GPU-accelerated computing.
