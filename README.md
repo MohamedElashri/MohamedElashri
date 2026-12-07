@@ -1,20 +1,24 @@
-### Hi there
+### Hi, I'm Mohamed Elashri
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=MohamedElashri&style=for-the-badge" alt="Profile views" />
-</p>
+I'm an **AI researcher** interested in agentic AI, reasoning, autonomous systems, and efficient machine learning.
 
-I am a particle physicist and scientific software developer working with the [LHCb experiment at CERN](https://home.cern/science/experiments/lhcb). My work combines particle-physics data analysis with C++, CUDA, Python, machine learning, and GPU-accelerated computing.
+I come from a background in particle physics and scientific computing, having worked on machine learning, GPU computing, and large-scale data analysis during my PhD at the [LHCb experiment at CERN](https://home.cern/science/experiments/lhcb).
 
-Beyond my research, I build and contribute to open-source software around scientific computing, ML/AI tooling, developer tools, and research infrastructure.
+Beyond research, I enjoy building open-source software, exploring new technologies, and developing tools that solve practical problems.
 
-- Working on GPU reconstruction and real-time processing for LHCb
-- Building scientific and AI tooling in C++, Python, Go, and CUDA
-- Interested in ML systems, GPU programming, Linux, and open-source software
+**Research and technical interests**
 
-[Website](https://melashri.net/) | [LinkedIn](https://linkedin.com/in/elashri) | [Google Scholar](https://scholar.google.com/citations?user=XtPg3SIAAAAJ&hl=en) | [Keybase](https://keybase.io/melashri)
+- Agentic AI and autonomous systems
+- Reasoning and knowledge representation
+- Machine learning systems and computational efficiency
+- GPU programming and high-performance computing
+- Open-source software and developer tooling
 
-**C++ · CUDA · Python · Go · PyTorch · ROOT · Linux**
+**Technologies:** Python / C++ / CUDA / Go / PyTorch / Linux
+
+[Website](https://melashri.net/) | [Blog](https://blog.melashri.net/) | [LinkedIn](https://linkedin.com/in/elashri) | [Google Scholar](https://scholar.google.com/citations?user=XtPg3SIAAAAJ&hl=en)
+
+**C++ · CUDA · Python · Go · PyTorch · Rust · Linux**
 
 ---
 
