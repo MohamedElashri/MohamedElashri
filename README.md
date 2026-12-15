@@ -26,10 +26,10 @@ Beyond research, I enjoy building open-source software, exploring new technologi
 
 <!-- BLOG-POST-LIST:START -->
 
+- [Fixing Microsoft 365 mail sync in Thunderbird 162](https://blog.melashri.net/posts/thunderbird-162-microsoft-365-sync-fix/)
 - [Introducing mdiff, a code review app](https://blog.melashri.net/posts/mdiff-introduction/)
 - [The password you set while debugging](https://blog.melashri.net/micro/weak-passwords/)
 - [Moving my passwords off Vaultwarden before I have to](https://blog.melashri.net/posts/bitwarden-fiasco/)
 - [OpenSSH 10.3 to 10.6: what actually changes for you](https://blog.melashri.net/posts/openssh_106/)
-- [Don't Make Job Referrals Public](https://blog.melashri.net/micro/public-job-referral/)
 
 <!-- BLOG-POST-LIST:END -->
