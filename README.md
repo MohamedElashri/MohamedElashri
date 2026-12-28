@@ -26,10 +26,10 @@ Beyond research, I enjoy building open-source software, exploring new technologi
 
 <!-- BLOG-POST-LIST:START -->
 
+- [Apparently, I am not human enough](https://blog.melashri.net/micro/human-captcha/)
 - [My 2026 projects](https://blog.melashri.net/micro/2026-projects/)
 - [I don't want your cold reach](https://blog.melashri.net/micro/dont-care/)
 - [Fixing Microsoft 365 mail sync in Thunderbird 162](https://blog.melashri.net/posts/thunderbird-162-microsoft-365-sync-fix/)
 - [Introducing mdiff, a code review app](https://blog.melashri.net/posts/mdiff-introduction/)
-- [The password you set while debugging](https://blog.melashri.net/micro/weak-passwords/)
 
 <!-- BLOG-POST-LIST:END -->
