@@ -26,10 +26,10 @@ Beyond research, I enjoy building open-source software, exploring new technologi
 
 <!-- BLOG-POST-LIST:START -->
 
+- [Remove LLM desktop apps](https://blog.melashri.net/micro/llm-desktop/)
 - [OpenSSH 10.7: what to check before you upgrade](https://blog.melashri.net/micro/openssh-107/)
 - [Apparently, I am not human enough](https://blog.melashri.net/micro/human-captcha/)
 - [My 2026 projects](https://blog.melashri.net/micro/2026-projects/)
 - [I don't want your cold reach](https://blog.melashri.net/micro/dont-care/)
-- [Fixing Microsoft 365 mail sync in Thunderbird 162](https://blog.melashri.net/posts/thunderbird-162-microsoft-365-sync-fix/)
 
 <!-- BLOG-POST-LIST:END -->
